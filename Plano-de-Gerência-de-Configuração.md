@@ -32,14 +32,12 @@ Seguindo a imagem apresentado de baixo para cima: cada desenvolvedor deve ter su
   
 Para nomeação de um branch utilize o seguinte padrão:
  
-"issue-id da issue"
-
+"issue-id da issue" ..
 **EX:** issue-15
 
 Para mensagens de commit: 
 
-"[#id issue] descrição"
-
+"[#id issue] descrição" ..
 **EX:** "[#15]- Atualização da classe pessoa" 
 
 
