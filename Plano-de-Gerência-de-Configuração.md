@@ -19,6 +19,6 @@ Postgres   | 9.X       | Banco de dados
 Tomcat     | 7.0 a 8.5 | Servidor web java
 Java JDK   | 1.8       | Pacote com utilitários para dev em java
 
-**Obs: ** as configurações inicias do projeto estão descritas no README, nele você pode acompanhar um pequeno tutorial para configurar o projeto. 
+**Obs: **as configurações inicias do projeto estão descritas no README, nele você pode acompanhar um pequeno tutorial para configurar o projeto. 
 
 
