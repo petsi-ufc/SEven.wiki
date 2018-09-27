@@ -29,5 +29,5 @@ O monitoramento do código será feito a partir da seguinte política de branche
 Seguindo a imagem apresentado de baixo para cima: cada desenvolvedor deve ter sua branch caso seja alocado para trabalhar em uma issue, o nome da branch deve seguir o padrão definido na seção 3.1. Terminado o trabalho, caso todos os testes tenham resultado positivo, o desenvolvedor solicita a revisão da branch para um outro desenvolvedor. Estando em perfeito estado, a branch deve ser acoplada à branch **develop**. A branch de **develop** deve ser integrada à branch **master**, após apresentar resultados posivitos nos testes finais. Por sua vez a branch **develop** somente será integrada a master na entrega das releases.
 
 ### 3.1. Padrões de Nomeação
-
-
+  
+Para nomeação de um branch utilize o seguinte padrão: **[id-da-issue][titulo-da-issue]**
