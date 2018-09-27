@@ -19,6 +19,8 @@ Postgres   | 9.X       | Banco de dados
 Tomcat     | 7.0 a 8.5 | Servidor web java
 Java JDK   | 1.8       | Pacote com utilitários para dev em java
 
-**Obs: **as configurações inicias do projeto estão descritas no README, nele você pode acompanhar um pequeno tutorial para configurar o projeto. 
+As configurações inicias do projeto estão descritas no README, nele você pode acompanhar um pequeno tutorial para configurar o projeto.
 
-
+## 3. Política de Monitoramento de Código
+O monitoramento do código será feito a partir da seguinte política de branches:
+![Politica de Branch ](https://drive.google.com/file/d/1ge9d2HCsttRiG1lPrg2hrWRR-0w_1TKD/view?usp=sharing)
