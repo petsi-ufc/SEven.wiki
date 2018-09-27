@@ -36,7 +36,7 @@ Para nomeação de um branch utilize o seguinte padrão:
 
 Para mensagens de commit: 
 
-"[#(id da issue)] - (descrição)" → **EX:** *"[#15]- Atualização da classe pessoa"*
+"[#(id da issue)] - (descrição)" → **EX:** *"[#15] - Atualização da classe pessoa"*
 
 
 
