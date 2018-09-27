@@ -25,10 +25,6 @@ As configurações inicias do projeto estão descritas no README, nele você pod
 O monitoramento do código será feito a partir da seguinte política de branches:
 
 ***
-![wdd](https://drive.google.com/open?id=1ge9d2HCsttRiG1lPrg2hrWRR-0w_1TKD)
-***
-
-
-
+![Politica de Branch](https://drive.google.com/open?id=1ge9d2HCsttRiG1lPrg2hrWRR-0w_1TKD)
 ***
 
