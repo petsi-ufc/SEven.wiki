@@ -25,6 +25,6 @@ As configurações inicias do projeto estão descritas no README, nele você pod
 O monitoramento do código será feito a partir da seguinte política de branches:
 
 ***
-![Politica de Branch](https://drive.google.com/open?id=1ge9d2HCsttRiG1lPrg2hrWRR-0w_1TKD)
+![Politica de Branch](https://lh3.googleusercontent.com/umig3TrMOSoHrB0LCaqZ1YvSCm4i1qQmHJZfwwoZVygp9BB__iScF7m6_bGZpcXT0-jbflEJEf8nrgWENiPjBXBG5ZNJ-Z87QezYVXiJSO3jbjsOt7xwSSgGsmAqBedhVkOcDGREQcUpAttHaB4PxSGvpSggHdyr4mCW16_X2y5EtkDev2UVoN-hUuP-hjU6yzj-2q7y4oR7iE923-O4C1fW-eGJRuHK-u-1wV2XAnWbgam6r59hN3XtGHbK2yixWsmhKZ-Is9VAMLr5iigFuOk7mhf__usXsz-IfK1T7TTbbMrl6sGPZapCVlNUoxh_WCgkVdP2iIgOZAZY74s20bSexBc5ZDPnYnc5bP-32ec7w9jS1p82reJ0y4zCENKbjeJ4SEtzphZCZncLw8S4QzKYkYAMwSfMTYz7IgN4B_jyp_9RcAlPDg8vMNPOl7wKzG4ZrQYbsNjewMFAhDipebONfx2vUyiZotVNIOivS9CKjTC0H_Mf1PzdC34r90RyrMgP1MOOs02q6Ah_jQzyZ75gj53PMgNbgnhA7xeYiSKcdKfrGXcR9Mf0NHnr73ewEoIwngHOabYE69Xj62P3gskv3J6PcuovwsOfMrNLDwHFa-pojnkgKoqih0yq_7I=w1141-h641-no)
 ***
 
