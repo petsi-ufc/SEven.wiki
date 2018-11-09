@@ -24,7 +24,7 @@ As configurações inicias do projeto estão descritas no README, nele você pod
 ## 3. Política de Monitoramento de Código
 O monitoramento do código será feito a partir da seguinte política de branches:
 
-![Política de Branch](https://photos.google.com/share/AF1QipMH5PwAAGB31yaoI4IX6sHlogoauNnzTCey_BMwycMRWeDfymhI4eZVb6kWo_G5Hg?key=OG0zcFh2ZXVHMGRGY3BOSTl1eDFqWWFEYTlhTERB)
+![Política de Branch](https://drive.google.com/open?id=1vg71_bXsXWIqdfZsZrmRCV5ZIFn5bO4b)
 
 Seguindo a imagem apresentado de baixo para cima: cada desenvolvedor deve ter sua branch caso seja alocado 
 para trabalhar em uma issue, o nome da branch deve seguir o padrão definido na seção 3.1. Terminado o trabalho, 
